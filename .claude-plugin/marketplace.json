@@ -1,5 +1,6 @@
 {
   "name": "viral-manager",
+  "description": "Viral Manager for Claude: virality detection, AI breakdowns and creator briefs for TikTok and Instagram, through a remote MCP server.",
   "owner": {
     "name": "Viral Manager",
     "email": "support@viral-managers.com",
