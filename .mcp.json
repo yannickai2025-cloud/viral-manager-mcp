@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "viral-manager": {
+      "type": "http",
+      "url": "https://viral-managers.com/api/mcp"
+    }
+  }
+}

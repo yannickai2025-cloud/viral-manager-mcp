@@ -1,0 +1,15 @@
+{
+  "name": "viral-manager",
+  "owner": {
+    "name": "Viral Manager",
+    "email": "support@viral-managers.com",
+    "url": "https://viral-managers.com"
+  },
+  "plugins": [
+    {
+      "name": "viral-manager",
+      "source": "./",
+      "description": "Virality detection for creator agencies: find viral posts, AI breakdowns, creator briefs. Remote MCP server, OAuth sign-in."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "viral-manager",
+  "displayName": "Viral Manager",
+  "version": "1.0.0",
+  "description": "Virality detection for creator agencies: find viral posts, AI breakdowns, creator briefs. Connects Claude to your Viral Manager workspace through its remote MCP server.",
+  "author": {
+    "name": "Viral Manager",
+    "email": "support@viral-managers.com",
+    "url": "https://viral-managers.com"
+  },
+  "homepage": "https://viral-managers.com/features/en/mcp-ai-agents",
+  "repository": "https://github.com/yannickai2025-cloud/viral-manager-mcp",
+  "keywords": [
+    "mcp",
+    "tiktok",
+    "instagram",
+    "virality",
+    "creator-agency",
+    "content-ops",
+    "viral-posts"
+  ],
+  "mcpServers": "./.mcp.json"
+}

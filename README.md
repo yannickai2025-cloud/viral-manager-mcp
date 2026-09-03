@@ -14,7 +14,16 @@ Transport: Streamable HTTP (stateless). SSE is not served.
 
 **Claude.ai / Claude Desktop (custom connector):** add `https://viral-managers.com/api/mcp` as a custom connector. OAuth 2.1 discovery and dynamic client registration (RFC 7591) are handled automatically, nothing to configure.
 
-**Claude Code:**
+**Claude Code, as a plugin** (this repository is also a one-plugin marketplace):
+
+```
+/plugin marketplace add yannickai2025-cloud/viral-manager-mcp
+/plugin install viral-manager@viral-manager
+```
+
+Then run `/mcp` and sign in: the server uses OAuth, no key to paste.
+
+**Claude Code, as a plain MCP server:**
 
 ```bash
 claude mcp add --transport http viral-manager https://viral-managers.com/api/mcp
