@@ -1,0 +1,31 @@
+# viral-manager
+
+Command line for [Viral Manager](https://viral-managers.com): find the Instagram Reels and TikToks going viral, get AI breakdowns of why they worked, trending sounds, and run content production for creator teams. Built for humans and for AI agents (Claude Code, Codex, OpenClaw, Cursor...).
+
+```sh
+npx viral-manager trial                 # free 7-day read-only key, no account
+npx viral-manager discovery --sort multiplier --limit 5
+npx viral-manager sounds --niche fitness
+```
+
+With an account, create an API key in Settings > API and MCP, then:
+
+```sh
+npx viral-manager login vm_...
+npx viral-manager viral --limit 10
+npx viral-manager analyze https://www.instagram.com/reel/XXXX/
+npx viral-manager call list_assignments --json '{"status":"in_progress"}'
+```
+
+Every command prints JSON. `npx viral-manager help` lists them all.
+
+## For AI agents
+
+- Skill: [`skills/viral-manager/SKILL.md`](skills/viral-manager/SKILL.md) teaches the common tasks.
+- Same tools over MCP: `https://viral-managers.com/api/mcp` (OAuth 2.1 or API key).
+- REST + OpenAPI: `https://viral-managers.com/openapi.json`.
+- Docs for agents: `https://viral-managers.com/docs/mcp.md`.
+
+No dependencies, Node 18+. The key is read from `VIRAL_MANAGER_API_KEY`, else `~/.config/viral-manager/config.json`.
+
+MIT license.

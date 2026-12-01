@@ -1,0 +1,39 @@
+{
+  "name": "viral-manager",
+  "version": "0.1.0",
+  "description": "Command line for Viral Manager: find viral Instagram Reels and TikToks, AI breakdowns, trending sounds and content production, for humans and AI agents.",
+  "type": "module",
+  "bin": {
+    "viral-manager": "bin/viral-manager.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "viral",
+    "instagram",
+    "tiktok",
+    "reels",
+    "social-media",
+    "mcp",
+    "ai-agent",
+    "cli",
+    "agent-skills"
+  ],
+  "homepage": "https://viral-managers.com/docs/mcp",
+  "license": "MIT",
+  "author": "Viral Manager <support@viral-managers.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yannickai2025-cloud/viral-manager-mcp.git",
+    "directory": "cli"
+  },
+  "bugs": {
+    "email": "support@viral-managers.com"
+  }
+}
