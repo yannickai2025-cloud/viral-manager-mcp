@@ -26,6 +26,12 @@ Every command prints JSON. `npx viral-manager help` lists them all.
 - REST + OpenAPI: `https://viral-managers.com/openapi.json`.
 - Docs for agents: `https://viral-managers.com/docs/mcp.md`.
 
+## Pricing
+
+- **Free trial**: 7 days, read-only (Discovery preview and trending sounds), no account, no payment: `npx viral-manager trial`.
+- **Pay per call**: a prepaid balance of $10, $25, $50 or $100 (`POST https://viral-managers.com/api/agent/credits?amount=10`, HTTP 402, Machine Payments Protocol). `list_discovery_posts` $0.01 (full catalogue), `get_post_analysis` $0.01, `analyze_post_url` $0.15 (free if the post was already analyzed), trending sounds free. A call that fails is refunded. `npx viral-manager credits` shows the prices and your balance.
+- **Plans**: Solo $25, Starter $49, Scale $149, Agency $300 a month. MCP and API access come with Scale and Agency; workspaces opened by an agent (`GET https://viral-managers.com/api/agent/subscribe`) get it on every plan, for 30 prepaid days with no auto-renewal. Full grid: https://viral-managers.com/pricing
+
 No dependencies, Node 18+. The key is read from `VIRAL_MANAGER_API_KEY`, else `~/.config/viral-manager/config.json`.
 
 MIT license.

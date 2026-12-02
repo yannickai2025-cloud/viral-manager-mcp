@@ -27,7 +27,7 @@ Virality
   discovery [--limit 10] [--niche fitness] [--sort page|multiplier|recent] [--days 7]
                                              Viral Manager's catalogue of viral posts across niches
   analysis <post_id>                         AI breakdown of a post (hook, structure, why it worked)
-  analyze <instagram_or_tiktok_url>          Analyze any post (uses 1 daily AI credit)
+  analyze <instagram_or_tiktok_url>          Analyze any post (1 daily AI credit, or $0.15 pay per call)
   sounds [--niche fitness] [--limit 10]      Trending sounds on Instagram Reels
 
 Production

@@ -21,7 +21,7 @@ Every command prints JSON. Errors come with an `error` code and a `message` that
 1. **Morning review: what went viral?**
    `npx viral-manager viral --limit 10` (the user's watchlist), then `npx viral-manager discovery --sort multiplier --limit 10` (across niches). To poll, keep the `next_since` of `viral` and pass it back with `--since`.
 2. **Why did this post work?**
-   `npx viral-manager analysis <post_id>` for a post already in Viral Manager. For any other link: `npx viral-manager analyze <url>` (uses 1 daily AI credit; the analysis is asynchronous, read it back with `analysis` a minute later).
+   `npx viral-manager analysis <post_id>` for a post already in Viral Manager. For any other link: `npx viral-manager analyze <url>` (1 daily AI credit on a plan, $0.15 with pay per call; the analysis is asynchronous, read it back with `analysis` a minute later).
 3. **What to film next, with which sound?**
    Combine the top posts of the niche (`discovery --niche fitness`) with `npx viral-manager sounds --niche fitness`.
 4. **Brief a creator.**
