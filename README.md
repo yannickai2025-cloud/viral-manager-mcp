@@ -29,6 +29,8 @@ This repository holds what agents need to use it: the connection guide for the r
 claude mcp add --transport http viral-manager https://viral-managers.com/api/mcp
 ```
 
+**Cline and other clients:** see [`llms-install.md`](llms-install.md).
+
 **Scripts, other clients and the REST API:** send an API key as a bearer token (`Authorization: Bearer vm_...`). Keys are created in the app under Settings › API and MCP.
 
 ## Access for agents without a human account
